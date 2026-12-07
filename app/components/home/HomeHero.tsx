@@ -9,7 +9,7 @@ const DEFAULT_PHONE = '+971 54 328 2042'
 // contact copy, gathered where a visitor deciding whether to call sees them.
 const responseTimes = [
   { task: 'Most issues fixed remotely', detail: 'Counted from when you report it', value: '30', unit: 'min' },
-  { task: 'Support on site or remote', detail: 'Anywhere in Dubai, Sharjah or Abu Dhabi', value: '1', unit: 'hrs' },
+  { task: 'On-site support in Dubai', detail: '2 hrs Sharjah · 3 hrs Abu Dhabi', value: '1', unit: 'hr' },
   { task: 'A tailored quote', detail: 'For a new project or an AMC plan', value: '24', unit: 'hrs' },
 ]
 
