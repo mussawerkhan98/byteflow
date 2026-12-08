@@ -17,7 +17,7 @@ export default async function HomeAbout() {
   return (
     <section aria-labelledby="about-title" className="hp-section hp-tinted">
       <div className="page-container">
-        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-16">
+        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-7">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <SectionTitle id="about-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />
