@@ -144,7 +144,7 @@ export default async function HomeReviews({ items = [], figures = figuresFrom(nu
   return (
     <section aria-labelledby="reviews-title" className="hp-section hp-divided">
       <div className="page-container">
-        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
+        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">
           <div className="lg:col-span-7">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <SectionTitle id="reviews-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />

@@ -36,7 +36,7 @@ export default async function HomeTech() {
   return (
     <section aria-labelledby="tech-title" className="hp-section">
       <div className="page-container">
-        <header data-reveal className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
+        <header data-reveal className="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-12">
           <div className="lg:col-span-8">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <SectionTitle id="tech-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />

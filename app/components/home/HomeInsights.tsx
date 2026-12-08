@@ -67,12 +67,12 @@ export default async function HomeInsights({ posts }: { posts: Post[] }) {
   return (
     <section aria-labelledby="insights-title" className="hp-section hp-tinted">
       <div className="page-container">
-        <header data-reveal className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
+        <header data-reveal className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-16">
           <div className="max-w-3xl">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <SectionTitle id="insights-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />
           </div>
-          <div className="lg:max-w-sm lg:pb-1">
+          <div className="lg:max-w-md">
             {copy.intro && <p className="hp-lead">{copy.intro}</p>}
             <Button href={copy.link || '/blog'} variant="ghost" className="mt-6">
               {copy.link_label}

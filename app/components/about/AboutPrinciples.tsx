@@ -16,7 +16,7 @@ export default function AboutPrinciples({ content }: { content: HomeBlock }) {
     <section aria-labelledby="principles-title" className="hp-section">
       <div className="page-container">
         <div data-reveal className="hp-panel overflow-hidden rounded-[2rem] shadow-[var(--hp-shadow-lg)]">
-          <header className="ab-pillars-top flex flex-col gap-6 border-b border-[var(--hp-line)] p-7 sm:p-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16 lg:p-12">
+          <header className="ab-pillars-top flex flex-col gap-6 border-b border-[var(--hp-line)] p-7 sm:p-10 lg:flex-row lg:items-start lg:justify-between lg:gap-16 lg:p-12">
             <div className="max-w-3xl">
               <Eyebrow>{copy.eyebrow}</Eyebrow>
               <SectionTitle id="principles-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />

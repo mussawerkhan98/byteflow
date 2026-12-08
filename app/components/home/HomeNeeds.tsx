@@ -29,7 +29,7 @@ export default async function HomeNeeds() {
   return (
     <section aria-labelledby="needs-title" className="hp-section">
       <div className="page-container">
-        <header data-reveal className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
+        <header data-reveal className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-16">
           <div className="max-w-3xl">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <h2 id="needs-title" className="hp-h2 mt-5">
