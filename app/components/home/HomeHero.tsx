@@ -175,7 +175,7 @@ export default function HomeHero({
       </div>
 
       {/* Trust band: the response times, large, divided by hairlines. */}
-      <div className="page-container pb-14 pt-4 sm:pb-16 lg:pb-20">
+      <div className="page-container pb-4 pt-4 sm:pb-6 lg:pb-8">
         <div
           aria-labelledby="hero-response-title"
           role="region"

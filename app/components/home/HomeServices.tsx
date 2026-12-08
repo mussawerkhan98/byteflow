@@ -157,14 +157,14 @@ export default async function HomeServices() {
     .filter((group) => group.count)
 
   return (
-    <section id="services" aria-labelledby="services-title" className="hp-section scroll-mt-28">
+    <section id="services" aria-labelledby="services-title" className="hp-section hp-section-after-hero scroll-mt-28">
       <div className="page-container">
-        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-10">
+        <header data-reveal className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
           <div className="lg:col-span-7">
             <Eyebrow>{copy.eyebrow}</Eyebrow>
             <SectionTitle id="services-title" heading={copy.heading} soft={copy.heading_soft} className="mt-5" />
           </div>
-          <p className="hp-lead max-w-md lg:col-span-5 lg:justify-self-end">{copy.intro}</p>
+          <p className="hp-lead max-w-xl lg:col-span-5 lg:justify-self-end">{copy.intro}</p>
         </header>
 
         <div className="mt-12 lg:mt-14">
