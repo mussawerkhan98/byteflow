@@ -31,12 +31,25 @@ const storyHtml = (html: string) =>
     allowedSchemes: ['http', 'https', 'mailto', 'tel'],
   })
 
+/** Search snippet: whole sentences up to ~160 characters, else cut at a word. */
+const metaDescription = (full: string, max = 160) => {
+  if (full.length <= max) return full
+  let out = ''
+  for (const sentence of full.match(/[^.!?]+[.!?]+/g) ?? []) {
+    if ((out + sentence).trim().length > max) break
+    out += sentence
+  }
+  out = out.trim()
+  if (out.length >= 80) return out
+  return full.slice(0, max - 1).replace(/\s+\S*$/, '') + '…'
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const project = await getProjectBySlug(slug)
   if (!project) return {}
   const title = `${project.title} | Byteflow Projects`
-  const description = plainText(project.description)
+  const description = metaDescription(plainText(project.description))
   const photo = projectPhoto(project)
   return {
     title,
