@@ -52,6 +52,7 @@ const OFF_UNTIL_FILLED = new Set<ServiceSectionKey>(['highlights', 'plans', 'com
 const TAILOR: Record<string, { title: string; description: string; noun: string; finish: string; onsite: boolean; icons: string[] }> = {
   'cyber-security': { title: 'Cyber Security Services Dubai | Firewall & EDR | Byteflow', description: 'Enterprise cyber security for UAE businesses. Next-gen firewall, endpoint detection, email security and 24/7 threat monitoring. Stop ransomware before it encrypts.', noun: 'cyber security', finish: 'to round-the-clock monitoring.', onsite: true, icons: ['shield', 'laptop', 'check', 'monitor'] },
   'system-integration': { title: 'System Integration Dubai | Network & CCTV | Byteflow', description: 'Complete system integration services for Dubai businesses. Structured cabling, server setup, CCTV, VoIP and multi-site network connectivity across UAE.', noun: 'system integration', finish: 'to the handover.', onsite: true, icons: ['network', 'server', 'camera', 'tools'] },
+  'cctv-installation-dubai': {"title": "CCTV Installation Dubai | SIRA-Compliant | Byteflow", "description": "CCTV installation in Dubai for offices, shops and warehouses: SIRA-compliant design, IP cameras, remote viewing and CCTV AMC. Free site survey.", "noun": "CCTV", "finish": "to the handover.", "onsite": true, "icons": ["camera", "network", "tools", "shield"]},
   'data-backup-recovery': { title: 'Data Backup & Recovery Dubai | Cloud Backup | Byteflow', description: 'Automated cloud backup and fast disaster recovery for Dubai businesses. Hourly backups, immutable storage, 4-hour server recovery. Never pay a ransom again.', noun: 'backup and recovery', finish: 'to tested, monitored backups.', onsite: true, icons: ['clock', 'cloud', 'server', 'shield'] },
   'cloud-services-dubai': { title: 'Cloud Services Dubai | Microsoft 365 & Azure | Byteflow', description: 'Managed cloud services for Dubai businesses. Microsoft 365 migration, Azure setup, cloud backup and hybrid infrastructure. Zero data loss, full ongoing management.', noun: 'cloud', finish: 'to a managed cloud.', onsite: true, icons: ['cloud', 'server', 'person', 'shield'] },
   'website-development': { title: 'Website Development Dubai | Apps & E-commerce | Byteflow', description: 'Professional website development, mobile apps and AI chatbots for Dubai businesses. WordPress, custom development, UAE payment gateways and Arabic language support.', noun: 'web and app development', finish: 'to launch day.', onsite: false, icons: ['laptop', 'fee', 'tools', 'monitor'] },
@@ -65,7 +66,7 @@ const fallbackTailor = { title: '', description: '', noun: 'this', finish: 'to t
  * The pages whose package buttons fill in the enquiry form with the service
  * and package to start with (each can switch it on its Packages & pricing tab).
  */
-const QUOTE_PREFILL = new Set(['cloud-services-dubai', 'cyber-security', 'data-backup-recovery', 'system-integration', 'graphics-designing'])
+const QUOTE_PREFILL = new Set(['cloud-services-dubai', 'cyber-security', 'data-backup-recovery', 'system-integration', 'cctv-installation-dubai', 'graphics-designing'])
 
 /** The words for each billing unit a package can pick, and for the two parts of a two-part price. */
 const unitLabels = {
