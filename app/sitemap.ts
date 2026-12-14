@@ -23,6 +23,7 @@ const staticRoutes: {
   { path: "/it-amc-services-dubai", priority: 0.9, changeFrequency: "monthly" },
   { path: "/cyber-security", priority: 0.9, changeFrequency: "monthly" },
   { path: "/system-integration", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/cctv-installation-dubai", priority: 0.9, changeFrequency: "monthly" },
   { path: "/data-backup-recovery", priority: 0.9, changeFrequency: "monthly" },
   { path: "/website-development", priority: 0.9, changeFrequency: "monthly" },
   { path: "/cloud-services-dubai", priority: 0.9, changeFrequency: "monthly" },

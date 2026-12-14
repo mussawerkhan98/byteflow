@@ -16,6 +16,7 @@ const OPTION_BY_SLUG: Record<string, string> = {
   'digital-marketing': 'Digital Marketing',
   'graphics-designing': 'UI/UX & Graphic Design',
   'system-integration': 'System Integration',
+  'cctv-installation-dubai': 'System Integration',
 }
 
 /**
